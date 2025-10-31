@@ -1,0 +1,9 @@
+bibentry(
+  bibtype = "Article",
+  title = "mKBO: Multigroup Kitagawa-Blinder-Oaxaca Decomposition",
+  author = "Max Thaning and Rense Nieuwenhuis",
+  journal = "SocArXiv",
+  year = "2025",
+  pages = "1--24",
+  doi = "10.31235/osf.io/6twvj_v1"
+)

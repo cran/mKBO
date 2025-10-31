@@ -1,0 +1,14 @@
+73e7a0fb05cd1795c74d1291693e26a7 *DESCRIPTION
+08d70a649be71cf37e7737ac048953dd *NAMESPACE
+1757ecfec86c026679cb745723d3b897 *R/data.R
+e6942c7c7d9829e8647cadae2f6c3305 *R/globals.R
+695d537551e9b8a65eaa42445373e211 *R/mKBO-package.R
+db6ada399237ab650a31a7ab7928eec1 *R/mkbo.R
+6103cf64233179749cdfc2b2042a4ba7 *R/mkbo_summary.R
+e445e72ac65c3932602fce0efa92de68 *R/mkbo_triangle.R
+51a7e20bd343e65bb0175f60f427121e *data/pums_subset.rda
+228c0319e737ed3686b0a53182bc1ec8 *inst/CITATION
+c3e8525dcdba12398cf37b5d02fa6375 *man/mkbo.Rd
+c823f72f954f927df8f2ba2ae305ed14 *man/mkbo_summary.Rd
+3ba03a10a0b84a719c4f4468b0534608 *man/mkbo_triangle.Rd
+5edc19dcd860ec9916c6e35e67a6aa76 *man/pums_subset.Rd
